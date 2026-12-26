@@ -19,3 +19,7 @@ Turns a single-file (or Vite) Three.js browser game into a 45-60s trailer. Every
 - Default: 1280x720 at 24 fps, 45-55s
 
 By Eldryn Steele / BuildrLabs. Games at https://elgrecgames.com
+
+## License
+
+MIT. See [LICENSE](LICENSE). Copyright (c) 2026 Eldryn Steele / BuildrLabs.
